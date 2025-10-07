@@ -1,0 +1,15 @@
+# Environment files
+.env
+*.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.ipynb_checkpoints/
+
+# Virtual environments
+env/
+venv/
